@@ -1,0 +1,27 @@
+{
+  "custom/power": {
+    "format": "",
+    "on-click": "wlogout -b 6 -T 350 -B 350 -L 300 -R 300",
+    "tooltip": false
+  },
+  "custom/shutdown": {
+    "format": "󰐥",
+    "on-click": "systemctl poweroff",
+    "tooltip": false
+  },
+  "custom/reboot": {
+    "format": "󰜉",
+    "on-click": "systemctl reboot",
+    "tooltip": false
+  },
+  "custom/sleep": {
+    "format": "󰤄",
+    "on-click": "systemctl suspend",
+    "tooltip": false
+  },
+  "custom/logout": {
+    "format": "󰗽",
+    "on-click": "hyprctl dispatch exit",
+    "tooltip": false
+  }
+}

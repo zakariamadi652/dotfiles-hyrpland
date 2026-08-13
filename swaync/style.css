@@ -1,0 +1,256 @@
+/* ── SWAYNC — Matches Waybar Palette ───────────────────────────
+ *  background:  #0a1c26   surface_container: #142e38
+ *  primary:     #e8a84c   surface_bright:    #2a4550
+ *  on_bg:       #e8dcd0   error:             #ffb4ab
+ * ────────────────────────────────────────────────────────────── */
+
+@define-color cc-bg rgba(10, 28, 38, 0.85);
+@define-color noti-border-color rgba(232, 168, 76, 0.2);
+@define-color noti-bg rgba(20, 46, 56, 0.65);
+@define-color noti-bg-darker rgba(20, 46, 56, 0.65);
+@define-color noti-bg-hover rgba(232, 168, 76, 0.1);
+@define-color noti-bg-focus rgba(232, 168, 76, 0.15);
+@define-color text-color #e8dcd0;
+@define-color text-color-disabled #8c8070;
+@define-color bg-selected rgba(232, 168, 76, 1.0);
+
+* {
+    font-family: JetBrainsMono NFP;
+    font-weight: bold;
+	font-size: 14px
+}
+
+.control-center .notification-row:focus,
+.control-center .notification-row:hover {
+    opacity: 1;
+    background: @noti-bg-darker
+}
+
+.notification-row {
+    outline: none;
+    margin: 20px;
+    padding: 0;
+}
+
+.notification {
+    background: transparent;
+    margin: 0px;
+}
+
+.notification-content {
+    background: @cc-bg;
+    padding: 7px;
+    border-radius: 12px;
+    border: 1px solid rgba(232, 168, 76, 0.2);
+    margin: 0;
+}
+
+.close-button {
+    background: rgba(232, 168, 76, 1.0);
+    color: #0a1c26;
+    text-shadow: none;
+    padding: 0;
+    border-radius: 50px;
+    margin-top: 5px;
+    margin-right: 5px;
+}
+
+.close-button:hover {
+    box-shadow: none;
+    background: rgba(232, 168, 76, 0.8);
+    transition: all .15s ease-in-out;
+    border: none
+}
+
+.notification-action {
+    color: @text-color;
+    border: 1px solid rgba(232, 168, 76, 0.2);
+    border-top: none;
+    border-radius: 0px 0px 12px 12px;
+    background: rgba(10, 28, 38, 0.6);
+}
+
+.notification-default-action:hover,
+.notification-action:hover {
+    color: @text-color;
+    background: rgba(232, 168, 76, 0.15);
+}
+
+.summary {
+	padding-top: 7px;
+    font-size: 13px;
+    color: @text-color;
+}
+
+.time {
+    font-size: 11px;
+    color: rgba(232, 168, 76, 1.0);
+    margin-right: 24px
+}
+
+.body {
+    font-size: 12px;
+    color: @text-color;
+}
+
+.control-center {
+    background: rgba(10, 28, 38, 0.85);
+    border: 1px solid rgba(232, 168, 76, 0.2);
+    border-radius: 16px;
+}
+
+.control-center-list {
+    background: transparent
+}
+
+.control-center-list-placeholder {
+    opacity: .5
+}
+
+.floating-notifications {
+    background: transparent
+}
+
+.blank-window {
+    background: alpha(black, 0.1)
+}
+
+.widget-title {
+    color: #e8dcd0;
+    background: @noti-bg-darker;
+    padding: 5px 10px;
+    margin: 10px 10px 5px 10px;
+    font-size: 1.5rem;
+    border-radius: 12px;
+}
+
+.widget-title>button {
+    font-size: 1rem;
+    color: @text-color;
+    text-shadow: none;
+    background: rgba(10, 28, 38, 0.5);
+    box-shadow: none;
+    border-radius: 10px;
+}
+
+.widget-title>button:hover {
+    background: rgba(232, 168, 76, 1.0);
+    color: #0a1c26;
+}
+
+.widget-dnd {
+    background: @noti-bg-darker;
+    padding: 5px 10px;
+    margin: 5px 10px 10px 10px;
+    border-radius: 12px;
+    font-size: large;
+    color: #e8dcd0;
+}
+
+.widget-dnd>switch {
+    border-radius: 12px;
+    background: rgba(42, 69, 80, 0.7);
+}
+
+.widget-dnd>switch:checked {
+    background: rgba(232, 168, 76, 1.0);
+    border: 1px solid rgba(232, 168, 76, 1.0);
+}
+
+.widget-dnd>switch slider {
+    background: rgba(10, 28, 38, 0.8);
+    border-radius: 10px
+}
+
+.widget-dnd>switch:checked slider {
+    background: rgba(10, 28, 38, 0.8);
+    border-radius: 10px
+}
+
+.widget-label {
+    margin: 10px 10px 5px 10px;
+}
+
+.widget-label>label {
+    font-size: 1rem;
+    color: @text-color;
+}
+
+.widget-mpris {
+    color: @text-color;
+    background: @noti-bg-darker;
+    padding: 5px 10px 0px 0px;
+    margin: 5px 10px 5px 10px;
+    border-radius: 12px;
+}
+
+.widget-mpris > box > button {
+    border-radius: 10px;
+}
+
+.widget-mpris-player {
+    padding: 5px 10px;
+    margin: 10px
+}
+
+.widget-mpris-title {
+    font-weight: 700;
+    font-size: 1.25rem
+}
+
+.widget-mpris-subtitle {
+    font-size: 1.1rem
+}
+
+.widget-buttons-grid {
+    font-size: x-large;
+    padding: 5px;
+    margin: 5px 10px 10px 10px;
+    border-radius: 12px;
+    background: @noti-bg-darker;
+}
+
+.widget-buttons-grid>flowbox>flowboxchild>button {
+    margin: 3px;
+    background: rgba(10, 28, 38, 0.5);
+    border-radius: 10px;
+    color: @text-color
+}
+
+.widget-buttons-grid>flowbox>flowboxchild>button:hover {
+    background: rgba(232, 168, 76, 1.0);
+    color: #0a1c26;
+}
+
+.widget-menubar>box>.menu-button-bar>button {
+    border: none;
+    background: transparent
+}
+
+.topbar-buttons>button {
+    border: none;
+    background: transparent
+}
+
+.widget-volume {
+    background: @noti-bg-darker;
+    padding: 5px 10px;
+    margin: 5px 10px 5px 10px;
+    border-radius: 12px;
+    color: @text-color;
+}
+
+.widget-volume trough {
+    background: rgba(10, 28, 38, 0.5);
+    border-radius: 10px;
+}
+
+.widget-volume highlight {
+    background: rgba(232, 168, 76, 1.0);
+    border-radius: 10px;
+}
+
+.widget-volume slider {
+    background: rgba(232, 168, 76, 1.0);
+    border-radius: 50%;
+}

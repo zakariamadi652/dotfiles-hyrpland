@@ -1,0 +1,155 @@
+/* ╔══════════════════════════════════════════════════════════════╗
+ * ║                 WAYBAR COLOR PALETTE                        ║
+ * ╠══════════════════════════════════════════════════════════════╣
+ * ║  HOW TO CHANGE COLORS:                                      ║
+ * ║                                                              ║
+ * ║  1. Edit the 6 "BASE PALETTE" colors below — these are      ║
+ * ║     the main colors everything else is built from.           ║
+ * ║                                                              ║
+ * ║  2. Then update the "SURFACE SHADES" section — these are     ║
+ * ║     darker/lighter versions of your base background.         ║
+ * ║                                                              ║
+ * ║  3. The rest (on_* colors, containers, etc.) are contrast    ║
+ * ║     colors. Only change them if text becomes hard to read.   ║
+ * ║                                                              ║
+ * ║  TIP: Use a tool like https://coolors.co to pick palettes.   ║
+ * ║  TIP: "on_" colors = text/icon color ON TOP of that color.   ║
+ * ║  TIP: "_container" = a muted/darker version used for pills.  ║
+ * ╚══════════════════════════════════════════════════════════════╝ */
+
+
+/* ── BASE PALETTE ──────────────────────────────────────────────
+ *  These 6 colors define the entire look.
+ *  Change these first!
+ * ──────────────────────────────────────────────────────────── */
+
+/* Main accent — used for active workspace, slider knob, icons */
+@define-color primary #e8a84c;
+
+/* Subtle accent — used for module text, battery/clock text */
+@define-color secondary #d4b494;
+
+/* Third accent — used for workspace labels, special elements */
+@define-color tertiary #8cc8d8;
+
+/* Bar & module background (the darkest color) */
+@define-color background #0a1c26;
+
+/* Error/alert base color */
+@define-color error #ffb4ab;
+
+/* Pure black for shadows and overlays */
+@define-color scrim #000000;
+@define-color shadow #000000;
+
+
+/* ── SURFACE SHADES ────────────────────────────────────────────
+ *  Graduated shades of your background color.
+ *  Go from darkest (_lowest) to lightest (_highest).
+ *  Make sure they contrast enough to see module boundaries.
+ * ──────────────────────────────────────────────────────────── */
+
+/* Same as background */
+@define-color surface #0a1c26;
+@define-color surface_dim #0a1c26;
+
+/* Slightly brighter — for hover highlights */
+@define-color surface_bright #2a4550;
+
+/* Module pill backgrounds (the one you see most) */
+@define-color surface_container #142e38;
+
+/* Steps above/below the main container shade */
+@define-color surface_container_high #1e3a46;
+@define-color surface_container_highest #284752;
+@define-color surface_container_low #0f2630;
+@define-color surface_container_lowest #05131a;
+
+/* Tint overlay — usually matches primary */
+@define-color surface_tint #e8a84c;
+
+/* A muted mid-tone, used for empty workspace dots, outlines */
+@define-color surface_variant #4a3f34;
+
+
+/* ── TEXT / ICON CONTRAST COLORS ───────────────────────────────
+ *  "on_X" = the text/icon color shown ON TOP of color X.
+ *  Only change these if text is hard to read against its bg.
+ * ──────────────────────────────────────────────────────────── */
+
+/* Text on the bar background */
+@define-color on_background #e8dcd0;
+@define-color on_surface #e8dcd0;
+@define-color on_surface_variant #ccc0b0;
+
+/* Text on primary-colored elements (e.g. active workspace) */
+@define-color on_primary #3c2400;
+
+/* Text on secondary-colored elements */
+@define-color on_secondary #2e2318;
+
+/* Text on tertiary-colored elements */
+@define-color on_tertiary #0c3040;
+
+/* Text on error-colored elements */
+@define-color on_error #690005;
+
+
+/* ── OUTLINE / BORDER COLORS ──────────────────────────────────
+ *  Used for borders, empty workspace indicators, slider tracks.
+ * ──────────────────────────────────────────────────────────── */
+
+@define-color outline #8c8070;
+@define-color outline_variant #4a3f34;
+
+
+/* ── CONTAINERS ────────────────────────────────────────────────
+ *  Muted/darker versions of each accent.
+ *  Used as background for grouped or nested elements.
+ * ──────────────────────────────────────────────────────────── */
+
+@define-color primary_container #5c3e00;
+@define-color on_primary_container #ffddb0;
+
+@define-color secondary_container #4a3a28;
+@define-color on_secondary_container #f0d4b4;
+
+@define-color tertiary_container #1e4858;
+@define-color on_tertiary_container #c0e6f2;
+
+@define-color error_container #93000a;
+@define-color on_error_container #ffdad6;
+
+
+/* ── FIXED VARIANTS ────────────────────────────────────────────
+ *  These stay the same in light/dark mode.
+ *  Mostly used internally — safe to leave as-is.
+ * ──────────────────────────────────────────────────────────── */
+
+@define-color primary_fixed #ffddb0;
+@define-color primary_fixed_dim #e8a84c;
+@define-color on_primary_fixed #241500;
+@define-color on_primary_fixed_variant #5c3e00;
+
+@define-color secondary_fixed #f0d4b4;
+@define-color secondary_fixed_dim #d4b494;
+@define-color on_secondary_fixed #1a1008;
+@define-color on_secondary_fixed_variant #4a3a28;
+
+@define-color tertiary_fixed #c0e6f2;
+@define-color tertiary_fixed_dim #8cc8d8;
+@define-color on_tertiary_fixed #001e2a;
+@define-color on_tertiary_fixed_variant #1e4858;
+
+
+/* ── INVERSE COLORS ────────────────────────────────────────────
+ *  Used for tooltips or inverted UI elements.
+ *  Usually the "opposite" of your main scheme.
+ * ──────────────────────────────────────────────────────────── */
+
+@define-color inverse_surface #e8dcd0;
+@define-color inverse_on_surface #302820;
+@define-color inverse_primary #7a5200;
+
+/* Reference — the color that seeded this palette */
+@define-color source_color #e8a84c;

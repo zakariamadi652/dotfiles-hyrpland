@@ -1,0 +1,156 @@
+@import "colors.css";
+
+/*======= MODULE INDEPENDENT =======*/
+#distro-group {
+  margin: 4px 5px;
+  background-color: @surface_container;
+  border-radius: 20px;
+  color: @primary;
+}
+
+#custom-distro {
+  color: @primary;
+  padding: 6px 15px 6px 10px;
+}
+
+/* ── APP LAUNCHER ICON COLORS ──────────────────────────────────
+ *  Each app gets its own accent color.
+ *  Change the hex values below to match your palette.
+ * ────────────────────────────────────────────────────────────── */
+
+/* Terminal — muted green */
+#custom-terminal {
+  color: #8abf84;
+  padding: 0px 10px;
+}
+
+/* Code editor — teal */
+#custom-code {
+  color: #8cc8d8;
+  padding: 0px 10px;
+}
+
+/* Office — burnt orange */
+#custom-office {
+  color: #d4844a;
+  padding: 0px 10px;
+}
+
+/* Obsidian — warm tan */
+#custom-obsidian {
+  color: #c4a07a;
+  padding: 0px 10px;
+}
+
+/* Files — golden */
+#custom-files {
+  color: #e8c472;
+  padding: 0px 10px 0px 8px;
+}
+
+/* Spotify — sage green */
+#custom-spotify {
+  color: #5aaa68;
+  padding: 0px 10px;
+}
+
+/* Browser — amber */
+#custom-browser {
+  color: #e8a84c;
+  padding: 0px 15px 0px 10px;
+}
+
+#power-profiles-daemon,
+#idle_inhibitor {
+  margin: 4px 5px;
+  padding: 6px 15px 6px 10px;
+  background-color: @surface_container;
+  border-radius: 20px;
+  color: @secondary_fixed_dim;
+}
+
+/*======= MODULE CAPSUL =======*/
+#audio,
+#media,
+#connections,
+#system,
+#storage {
+  margin: 4px 5px;
+  padding: 6px 6px;
+  background-color: @surface_container;
+  border-radius: 20px;
+  color: @secondary_fixed_dim;
+}
+
+#custom-media-icon {
+  color: #cba6f7; /* lavender/purple accent for media */
+  padding: 0 8px 0 4px;
+}
+
+#custom-media-prev,
+#custom-media-play,
+#custom-media-next {
+  padding: 0 6px;
+  color: @secondary_fixed_dim;
+}
+
+#custom-media-prev:hover,
+#custom-media-play:hover,
+#custom-media-next:hover {
+  color: @primary;
+}
+
+#disk,
+#memory,
+#cpu,
+#temperature,
+#bluetooth {
+  margin-right: 2px;
+  padding: 0 8px;
+}
+
+#network {
+  padding: 0px 10px 0px 4px;
+}
+
+#pulseaudio {
+  margin-right: 12px;
+  margin-left: 8px;
+}
+
+/*======= TRAY =======*/
+#tray-group {
+  margin: 4px 5px;
+  background-color: @surface_container;
+  border-radius: 20px;
+}
+
+#custom-tray-arrow {
+  padding: 6px 14px 6px 10px;
+  color: @primary;
+}
+
+#tray {
+  padding: 6px 10px;
+}
+
+#tray>.passive,
+#tray>.active,
+#tray>.needs-attention {
+  -gtk-icon-effect: none;
+}
+
+/*======= POWER BUTTON =======*/
+#custom-power {
+  margin: 4px 5px;
+  padding: 6px 15px;
+  background-color: @surface_container;
+  border-radius: 20px;
+  color: #ffb4ab; /* Muted red / error color */
+  transition: all 0.2s ease-in-out;
+}
+
+#custom-power:hover {
+  background-color: @surface_bright;
+  color: @primary;
+}
